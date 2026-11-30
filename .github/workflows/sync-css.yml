@@ -30,7 +30,7 @@ jobs:
       - name: Check out rap-skeleton-dev
         uses: actions/checkout@v7
         with:
-          repository: NISRA-Tech-Lab/rap-skeleton-dev
+          repository: NISRA-Tech-Lab/rap-skeleton
           token: ${{ secrets.RAP_SKELETON_READ_TOKEN }}
           path: source
           persist-credentials: false
